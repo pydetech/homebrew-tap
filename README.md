@@ -5,7 +5,7 @@ The Homebrew formula of the AppSpike CLI, `appspike`, which manages a project's 
 Install it:
 
 ```bash
-brew install pydetech/appspike/appspike
+brew install pydetech/tap/appspike
 ```
 
 Update it:
