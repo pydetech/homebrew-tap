@@ -10,7 +10,7 @@ class Appspike < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/pydetech/appspike-cli-dist/releases/download/1.0.0/appspike_1.0.0_darwin_amd64.tar.gz"
-      sha256 "051c7cac9dc1d910edafa91035ed174434e8a075afa11e7a1b8aa39ce4ee0e13"
+      sha256 "c6f7ef86d7bb5e4c90f9378865a695a9e0e2d13ad3d114d113d8a6c6e352cebd"
 
       def install
         bin.install "appspike"
@@ -18,7 +18,7 @@ class Appspike < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/pydetech/appspike-cli-dist/releases/download/1.0.0/appspike_1.0.0_darwin_arm64.tar.gz"
-      sha256 "12dc91c0608a54a46382c4bc839e598937d89739f2d65ab67c9c15350014fdb2"
+      sha256 "2d2bdee2cc128f3326b676e210da09cccea02045a393019efd4042bea5a52c8d"
 
       def install
         bin.install "appspike"
@@ -30,7 +30,7 @@ class Appspike < Formula
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
         url "https://github.com/pydetech/appspike-cli-dist/releases/download/1.0.0/appspike_1.0.0_linux_amd64.tar.gz"
-        sha256 "dd14b0b1a8fec9ec1353d08774f9a8619ea7efcc3e6f8b1eb6342c229aa4379c"
+        sha256 "09d4053f69b1f13ae09bd1f73b9089ea5a93f567e451f197eda889626e0ec061"
 
         def install
           bin.install "appspike"
@@ -40,7 +40,7 @@ class Appspike < Formula
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
         url "https://github.com/pydetech/appspike-cli-dist/releases/download/1.0.0/appspike_1.0.0_linux_arm64.tar.gz"
-        sha256 "2a57de2cd44186e79e4328c2165d9d52416f96e0b8fb1f6c9a912f5423e8ac67"
+        sha256 "470728d20f10cf0cb6cf408a6f61bb0f7e5ce3241fa1191ba04436246ca4ab8f"
 
         def install
           bin.install "appspike"
